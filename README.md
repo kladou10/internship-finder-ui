@@ -1,6 +1,6 @@
 #Internship Finder App - Figma case study 
 
-This repository showcases my Figma case study, based on a university project.
+This repository showcases Figma case study, based on a university project.
 The app is designed to help students and young professionals search, apply for, and track internship opportunities through a simple and intuitive user interface.
 
 
